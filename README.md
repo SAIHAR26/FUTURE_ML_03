@@ -90,4 +90,4 @@ FUTURE_ML_03
 Clone repository:
 
 ```bash
-git clone YOUR_REPOSITORY_LINK
+git clone https://github.com/SAIHAR26/FUTURE_ML_03.git
